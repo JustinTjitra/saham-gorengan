@@ -96,3 +96,4 @@ Append-only. Newest at the bottom. One entry per loop run, plus a line per chunk
 | 2026-11-28 20:04 | run (scheduled) | idle: 0 chunks; no ready chunks (P6-03 blocked on Q3, Q4, Q5); no owner answers | c280c7d | Idle since 2026-11-22 20:04. Baseline green (467). Last green commit: c280c7d |
 | 2026-11-29 00:04 | run (scheduled) | idle: 0 chunks; no ready chunks (P6-03 blocked on Q3, Q4, Q5); no owner answers | 5d8f1e7 | Idle since 2026-11-22 20:04. Baseline green (467). Last green commit: 5d8f1e7 |
 | 2026-11-29 04:04 | run (scheduled) | idle: 0 chunks; no ready chunks (P6-03 blocked on Q3, Q4, Q5); no owner answers | ec295ed | Idle since 2026-11-22 20:04. Baseline green (467). Last green commit: ec295ed |
+| 2026-11-29 08:04 | run (scheduled) | idle: 0 chunks; no ready chunks (P6-03 blocked on Q3, Q4, Q5); no owner answers | 949b627 | Idle since 2026-11-22 20:04. Baseline green (467). Last green commit: 949b627 |
